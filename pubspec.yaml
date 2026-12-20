@@ -1,0 +1,26 @@
+name: feech_font_li
+version: 1.0.0
+description: "Flutter Experience Emma Can Help - Font - Li"
+homepage: "https://github.com/shanyuliang/feech_font_li"
+repository: "https://github.com/shanyuliang/feech_font_li"
+issue_tracker: "https://github.com/shanyuliang/feech_font_li/issues"
+platforms:
+  android:
+  ios:
+  linux:
+  macos:
+  web:
+  windows:
+environment:
+  sdk: ">=3.13.7 <4.0.0"
+  flutter: ">=3.47.8"
+dependencies:
+  flutter:
+    sdk: flutter
+flutter:
+  generate: true
+  uses-material-design: true
+  fonts:
+    - family: LiShu
+      fonts:
+          - asset: assets/fonts/AlimamaDaoLiTi.ttf
