@@ -23,4 +23,4 @@ flutter:
   fonts:
     - family: LiShu
       fonts:
-          - asset: assets/fonts/AlimamaDaoLiTi.ttf
+        - asset: assets/fonts/AlimamaDaoLiTi.ttf
