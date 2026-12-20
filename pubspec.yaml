@@ -24,3 +24,12 @@ flutter:
     - family: LiShu
       fonts:
         - asset: assets/fonts/LiShu.ttf
+    - family: FangSong
+      fonts:
+        - asset: assets/fonts/AdobeFangSong.otf
+    - family: YouYuan
+      fonts:
+        - asset: assets/fonts/YouYuan.ttf
+    - family: KaiTi
+      fonts:
+        - asset: assets/fonts/AdobeKaiTi.otf

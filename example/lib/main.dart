@@ -36,6 +36,7 @@ class FontShowcasePage extends StatelessWidget {
   static const _ink = Color(0xFF202A24);
   static const _muted = Color(0xFF68736B);
   static const _green = Color(0xFF315C48);
+  static const fontFamily = "FangSong";
 
   @override
   Widget build(BuildContext context) {
@@ -63,7 +64,7 @@ class FontShowcasePage extends StatelessWidget {
                           '隶',
                           style: TextStyle(
                             color: Colors.white,
-                            fontFamily: 'LiShu',
+                            fontFamily: fontFamily,
                             package: 'feech_font_li',
                             fontSize: 24,
                           ),
@@ -108,7 +109,7 @@ class FontShowcasePage extends StatelessWidget {
                           '字里有风景',
                           style: TextStyle(
                             color: Colors.white,
-                            fontFamily: 'LiShu',
+                            fontFamily: fontFamily,
                             package: 'feech_font_li',
                             fontSize: MediaQuery.sizeOf(context).width < 420
                                 ? 42
@@ -152,7 +153,7 @@ class FontShowcasePage extends StatelessWidget {
                         child: Text(
                           '宣州谢朓楼饯别校书叔云',
                           style: TextStyle(
-                            fontFamily: 'LiShu',
+                            fontFamily: fontFamily,
                             package: 'feech_font_li',
                             fontSize: 48,
                             color: _ink,
@@ -166,7 +167,7 @@ class FontShowcasePage extends StatelessWidget {
                         child: Text(
                           '噫吁嚱，危乎高哉！',
                           style: TextStyle(
-                            fontFamily: 'LiShu',
+                            fontFamily: fontFamily,
                             package: 'feech_font_li',
                             fontSize: 32,
                             color: _ink,
@@ -180,7 +181,7 @@ class FontShowcasePage extends StatelessWidget {
                         child: Text(
                           '昨夜星辰昨夜风，昨夜星辰昨夜风。',
                           style: TextStyle(
-                            fontFamily: 'LiShu',
+                            fontFamily: fontFamily,
                             package: 'feech_font_li',
                             fontSize: 20,
                             color: _ink,
