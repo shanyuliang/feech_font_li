@@ -1,5 +1,5 @@
 name: feech_font_li
-version: 1.0.0
+version: 1.1.0
 description: "Flutter Experience Emma Can Help - Font - Li"
 homepage: "https://github.com/shanyuliang/feech_font_li"
 repository: "https://github.com/shanyuliang/feech_font_li"
@@ -24,3 +24,8 @@ flutter:
     - family: LiShu
       fonts:
         - asset: assets/fonts/LiShu.ttf
+    - family: Roboto
+      fonts:
+        - asset: assets/fonts/Roboto-Variable.ttf
+        - asset: assets/fonts/Roboto-VariableItalic.ttf
+          style: italic
