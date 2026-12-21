@@ -12,14 +12,7 @@ Use `dart pub publish` to publish new packages. Before that, make sure you have 
 dart run build_runner build
 ```
 
-## Example app
-
-Run the font showcase app from the `example` directory:
-
-```shell
-cd example
-flutter run
-```
+## Example usage
 
 The font is registered by the package and can be used with the `LiShu` family:
 
