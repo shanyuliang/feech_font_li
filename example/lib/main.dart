@@ -165,7 +165,6 @@ class FontShowcasePage extends StatelessWidget {
                           '噫吁嚱，危乎高哉！',
                           style: TextStyle(
                             fontFamily: fontFamily,
-                            package: 'feech_font_li',
                             fontSize: 32,
                             color: _ink,
                           ),
@@ -179,7 +178,6 @@ class FontShowcasePage extends StatelessWidget {
                           '昨夜星辰昨夜风，昨夜星辰昨夜风。',
                           style: TextStyle(
                             fontFamily: fontFamily,
-                            package: 'feech_font_li',
                             fontSize: 20,
                             color: _ink,
                           ),
@@ -203,6 +201,29 @@ class FontShowcasePage extends StatelessWidget {
                       "  style: TextStyle(\n"
                       "    fontFamily: 'LiShu',\n"
                       "    package: 'feech_font_li',\n"
+                      "  ),\n"
+                      ')',
+                      style: TextStyle(
+                        color: _ink,
+                        fontFamily: 'monospace',
+                        fontSize: 14,
+                        height: 1.6,
+                      ),
+                    ),
+                  ),
+                  const SizedBox(height: 12),
+                  Container(
+                    width: double.infinity,
+                    padding: const EdgeInsets.all(20),
+                    decoration: BoxDecoration(
+                      color: const Color(0xFFE9EDE5),
+                      borderRadius: BorderRadius.circular(20),
+                    ),
+                    child: const SelectableText(
+                      "Text(\n"
+                      "  '你好，世界',\n"
+                      "  style: TextStyle(\n"
+                      "    fontFamily: 'packages/feech_font_li/LiShu',\n"
                       "  ),\n"
                       ')',
                       style: TextStyle(

@@ -17,3 +17,7 @@
 ## 1.4.0
 
 * Update fallback fonts.
+
+## 1.5.0
+
+* Update fallback fonts.
