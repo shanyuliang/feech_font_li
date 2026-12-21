@@ -36,7 +36,7 @@ class FontShowcasePage extends StatelessWidget {
   static const _ink = Color(0xFF202A24);
   static const _muted = Color(0xFF68736B);
   static const _green = Color(0xFF315C48);
-  static const fontFamily = "FangSong";
+  static const fontFamily = "LiShu";
 
   @override
   Widget build(BuildContext context) {
